@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name — Personal Site</title>
+  <meta name="description" content="Personal website of Your Name." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="#top">Your Name</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">🌗</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <h1>Hi, I'm <span class="accent">Your Name</span>.</h1>
+      <p class="lead">A short one-line intro — what you do and what you care about.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#projects">See my work</a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About</h2>
+      <p>
+        A paragraph about you. Where you're based, what you're working on,
+        and what you're excited about right now. Keep it human and specific.
+      </p>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Project One</h3>
+          <p>What it is and why it matters, in a sentence or two.</p>
+          <a href="#" rel="noopener">View →</a>
+        </article>
+        <article class="card">
+          <h3>Project Two</h3>
+          <p>What it is and why it matters, in a sentence or two.</p>
+          <a href="#" rel="noopener">View →</a>
+        </article>
+        <article class="card">
+          <h3>Project Three</h3>
+          <p>What it is and why it matters, in a sentence or two.</p>
+          <a href="#" rel="noopener">View →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>
+        Reach me at
+        <a href="mailto:you@example.com">you@example.com</a>
+        or find me on
+        <a href="#" rel="noopener">GitHub</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Your Name. Built with HTML, CSS &amp; hosted on GitHub Pages.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
