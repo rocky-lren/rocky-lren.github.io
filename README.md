@@ -2,7 +2,7 @@
 
 My personal website, hosted on GitHub Pages.
 
-**Live:** https://rothssss.github.io
+**Live:** https://rocky-lren.github.io
 
 ## Structure
 - `index.html` — page content
@@ -15,4 +15,4 @@ Open `index.html` in a browser to preview locally. Edit the HTML/CSS/JS,
 then commit and push — GitHub Pages redeploys automatically within a minute.
 
 ## Deploy
-Pushing to the `main` branch of the `rothssss.github.io` repo publishes the site.
+Pushing to the `main` branch of the `rocky-lren.github.io` repo publishes the site.
